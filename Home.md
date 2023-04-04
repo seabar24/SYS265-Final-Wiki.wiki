@@ -7,7 +7,6 @@ This Wiki contains the documentation for SYS-265 Final Project
 * [[MGMT1-TEAM]] Remote Management Windows Box
 * [[W1-TEAM]] Windows Workstation 1
 * [[W2-TEAM]] Windows Workstation 2
-* [[Redundancy]]
 ***
 ## Milestone 2
 * [[]]
