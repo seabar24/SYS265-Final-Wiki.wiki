@@ -1,6 +1,5 @@
 # Joseph, Fatima, Sean Technical Documentation
 This Wiki contains the documentation for SYS-265 Final Project
-### [[Network Diagram]]
 ## Milestone 1
 * [[FW-TEAM]] Pfsense Firewall
 * [[DC1-TEAM]] Windows Domain Controller 1
