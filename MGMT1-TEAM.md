@@ -23,7 +23,7 @@ DNS
 ***
 
 ## Redundant Domain Controller Setup:
-- Using server manager, add dc1 to the list of managed servers.
+- Using server manager, add dc2 to the list of managed servers.
 - Make sure dc2 is configured with a computer name, static IP
 - On server manager, on dc2, select role-based or featured-based installation and download "Active Directory Domain Services"
 - Join dc2 to team.local
