@@ -1,4 +1,5 @@
 # Management System Setup:
+- Snapshot
 * Using sconfig from command prompt: make updates manual
 - IP: 172.16.1.14
 - gateway: 172.16.1.2
