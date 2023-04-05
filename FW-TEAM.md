@@ -10,7 +10,7 @@ Pick 1 - WAN (vmx0)
 - Configure IPv4 address WAN interface via DHCP?: n
 - Enter your new WAN IPv4 address: 10.0.17.24
 - Enter your new WAN IPv4 subnet bit count: 24
-- For WAN enter the new IPv4 upstream gateway address: **172.16.1.2**
+- For WAN enter the new IPv4 upstream gateway address: 172.16.1.24
 - Configure IPv6 address WAN interface via DHCP6?: n
 - Enter the new WAN IPv6 address: <ENTER> for none
 - Do you want to revert to HTTP as the webConfigurator protocol?: n
