@@ -1,2 +1,11 @@
 # Redundant Domain Controller 2 Setup:
 * Snapshot
+
+- IP: 172.16.1.13
+- Subnet Mask: 255.255.255.0
+- Gateway: 172.16.1.2
+- Preferred DNS: 172.16.1.12
+- Alt DNS: 172.16.1.2
+
+
+- _Install-WindowsFeature AD-Domain-Services -IncludeManagementTools_
