@@ -1,5 +1,5 @@
 # Domain Controller 1 Setup:
-- snapshot
+- Snapshot
 
 using sconfig, configure network settings:
 - IP: 172.16.1.12
