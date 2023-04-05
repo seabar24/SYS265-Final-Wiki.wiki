@@ -1,7 +1,7 @@
 | Requirement | Description | Test |
 | --- | --- | --- |
-| 1 | Redundant AD infrastructure using [[DC1-TEAM]] + [[DC2-TEAM]]. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via [[W1-TEAM]] + [[W2-TEAM]] + [[MGMT1-TEAM]]. | 1, 2, 3, 4 |
-| 1.1 | [[W1-TEAM]] and [[W2-TEAM]] has connectivity to internet via Name and IP Address. | 1 |
+| 1 | Redundant AD infrastructure using [[DC1-TEAM]] + [[DC2-TEAM]]. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via [[W1-TEAM]] + [[W2-TEAM]] + [[MGMT1-TEAM]]. | [[1]], [[2]], [[3]]|
+| 1.1 | [[W1-TEAM]] and [[W2-TEAM]] has connectivity to internet via Name and IP Address. | [[1]] |
 | 2 | [[DHCP1-TEAM]] and [[DHCP2-TEAM]] should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from [[W1-TEAM]]. | TBD |
 | 3 | [[MGMT2-TEAM]] will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | TBD |
 | 4 | [[UTIL-TEAM]] will be a system that you can provision with a new application via [[MGMT2-TEAM]] and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util, using an Ansible playbook. | TBD |
