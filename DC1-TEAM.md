@@ -12,5 +12,5 @@ using sconfig, configure network settings:
 ***
 
 Installing AD on server core using powershell:
-- _Install-WindowsFeature AD-Domain-Services -IncludeManagementTools_
-- _Install-ADDSForest -DomainName team.local_
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+`Install-ADDSForest -DomainName team.local`
