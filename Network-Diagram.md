@@ -1,1 +1,1 @@
-![SYS265 Final Project Arc Drawing drawio](https://user-images.githubusercontent.com/39593578/230160270-82ab73ea-e420-497a-a9b5-39e10bfaa2d3.png)
+![image](https://user-images.githubusercontent.com/39593578/230220103-0636b7ab-a13c-4fcb-97aa-5a6590eef1b2.png)
