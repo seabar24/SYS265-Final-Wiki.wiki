@@ -23,7 +23,7 @@ Pick 2 - LAN (vmx1)
 - Do you want to enable DHCP server on LAN?: n
 - Do you want to revert to HTTP as the webConfigurator protocol?: n
 
-When wks is up, navigate to https://10.0.5.2 using admin/pfsense creds.
+When wks is up, navigate to https://172.16.1.2 using admin/pfsense creds.
 - hostname: fw-team
 - domain: team.local
 - primary dns server: 8.8.8.8
