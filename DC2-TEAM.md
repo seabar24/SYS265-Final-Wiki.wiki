@@ -12,4 +12,5 @@ using sconfig, configure network settings:
 Installing AD on server core using powershell:
 - `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 
-## Redundancy Setup on [[MGMT1-TEAM]]
+## Redundancy Setup:
+* on [[MGMT1-TEAM]]
