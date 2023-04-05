@@ -10,4 +10,4 @@ using sconfig, configure network settings:
 - Computer Name: dc2-team
 
 Installing AD on server core using powershell:
-- _Install-WindowsFeature AD-Domain-Services -IncludeManagementTools_
+- `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
