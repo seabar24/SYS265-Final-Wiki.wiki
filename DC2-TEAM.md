@@ -8,5 +8,5 @@ using sconfig, configure network settings:
 - Preferred DNS: 172.16.1.12
 - Alt DNS: 172.16.1.2
 
-
+Installing AD on server core using powershell:
 - _Install-WindowsFeature AD-Domain-Services -IncludeManagementTools_
