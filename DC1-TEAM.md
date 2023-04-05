@@ -1,4 +1,5 @@
 # Domain Controller 1 Setup:
+- snapshot
 * using sconfig, configure network settings:
 - IP: 172.16.1.12
 - netmask: 255.255.255.0
