@@ -26,7 +26,9 @@ This Wiki contains the documentation for SYS-265 Final Project
 | [[DFS2-TEAM]] | Windows Server for DFS Services 2 |
 | [[MGMT1-TEAM]] | Windows Remote Management Server 1 |
 | [[MGMT2-TEAM]] | Ubuntu Remote Management Server 2 & Ansible Controller |
+***
 ## RVTM
 * [[RVTM]]
+***
 ## Network Diagram
 * [[Network Diagram]]
