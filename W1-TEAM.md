@@ -15,6 +15,8 @@ To set a hostname and add to domain:
 - Reboot after changes
 
 ***
+- In adapter settings, change DNS to 172.16.1.12 and then join the team.local domain
+ 
 After redundancy:
 - IP address: 172.16.1.100
 - Subnet Mask: 255.255.255.0
