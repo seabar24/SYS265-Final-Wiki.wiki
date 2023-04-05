@@ -6,6 +6,7 @@ change adapter settings
 - Subnet Mask: 255.255.255.0
 - Gateway: 172.16.1.2
 - DNS: 172.16.1.2
+- Computer Name: w1-team
 
 Adding a new local account:
 - Click on the magnifying glass and search 'lusrmgr.msc'. After adding user, add them to the Administrators group.
