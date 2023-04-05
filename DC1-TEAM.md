@@ -3,10 +3,10 @@
 
 using sconfig, configure network settings:
 - IP: 172.16.1.12
-- netmask: 255.255.255.0
-- gateway: 172.16.1.2
-- preferred dns: 172.16.1.2
-- computer name: dc1-team
+- Subnet Mask: 255.255.255.0
+- Gateway: 172.16.1.2
+- Preferred DNS: 172.16.1.2
+- Computer Name: dc1-team
 - REBOOT
 
 ***
