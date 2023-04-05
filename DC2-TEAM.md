@@ -1,6 +1,7 @@
 # Redundant Domain Controller 2 Setup:
 * Snapshot
 
+using sconfig, configure network settings:
 - IP: 172.16.1.13
 - Subnet Mask: 255.255.255.0
 - Gateway: 172.16.1.2
