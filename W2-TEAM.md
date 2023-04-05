@@ -1,5 +1,5 @@
 # Windows Workstation 2 Setup:
-- snapshot
+- Snapshot
 
 change adapter settings
 - IP address: 172.16.1.150
