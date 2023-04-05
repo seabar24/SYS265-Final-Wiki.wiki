@@ -1,4 +1,6 @@
 # PFsense Firewall Setup:
+- Snapshot
+
 * Setting up WAN/LAN
 - Should VLANs be set up: no (n)
 - Enter the WAN interface name: vmx0
