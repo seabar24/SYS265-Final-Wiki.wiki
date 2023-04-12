@@ -22,7 +22,7 @@
     - \*Press Enter On* **<Back>**
     - \*Press Enter On* **Set system hostname**
       - dhcp1-team
-    - \*Press Enter On* **<OK>**
+    - \*Press Enter On* **\<OK>**
     - \*Press Enter On* **Quit**
 ***
 ### DHCP Config:
