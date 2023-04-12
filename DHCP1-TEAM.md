@@ -15,7 +15,10 @@
   - \*Press Enter On* **Edit a connection**
     - \*Press Enter On* **ens192**
       - Adapter settings:
-        - Addresses 172.16.1./24
+        - Addresses: 172.16.1.10/24
+        - Gateway: 172.16.1.2
+        - DNS servers 172.16.1.12, 172.16.1.13
+        - Search domains team.local
 
 ***
 - In adapter settings, change DNS to 172.16.1.12 and then join the team.local domain
