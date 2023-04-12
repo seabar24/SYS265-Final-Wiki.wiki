@@ -18,8 +18,8 @@
         - Gateway: 172.16.1.2
         - DNS servers 172.16.1.12, 172.16.1.13
         - Search domains team.local
-    - \*Press Enter On* **<OK>**
-    - \*Press Enter On* **<Back>**
+    - \*Press Enter On* **\<OK>**
+    - \*Press Enter On* **\<Back>**
     - \*Press Enter On* **Set system hostname**
       - dhcp1-team
     - \*Press Enter On* **\<OK>**
