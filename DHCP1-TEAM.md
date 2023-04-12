@@ -29,3 +29,8 @@
 - sudo -i
 - yum install dhcpd -y
 - vi /etc/dhcp/dhcpd.conf
+
+- systemctl start dhcpd
+- systemctl enable dhcpd
+- systemctl status dhcpd
+- firewall-cmd --add-service=dhcp --permanent
