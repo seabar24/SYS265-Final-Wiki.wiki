@@ -34,4 +34,5 @@
 - systemctl enable dhcpd
 - systemctl status dhcpd
 - firewall-cmd --add-service=dhcp --permanent
+- firewall-cmd --reload
 - firewall-cmd --list-all
