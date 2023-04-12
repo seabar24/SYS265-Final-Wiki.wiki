@@ -12,8 +12,8 @@
 ### Networking/hostname:
 - sudo -i
 - nmtui
-  - * Press Enter On * **Edit a connection**
-    - * Press Enter On * **ens192**
+  - \*Press Enter On* **Edit a connection**
+    - \*Press Enter On* **ens192**
       - Adapter settings:
         - Addresses 172.16.1./24
 
