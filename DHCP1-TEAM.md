@@ -25,3 +25,7 @@
     - \*Press Enter On* **<OK>**
     - \*Press Enter On* **Quit**
 ***
+### DHCP Config:
+- sudo -i
+- yum install dhcpd -y
+- vi /etc/dhcp/dhcpd.conf
