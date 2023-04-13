@@ -28,6 +28,8 @@ After saving that, the next command you want to run is `docker compose up -d` an
 
 Then to make sure the state of your containers are 'Up', run `docker-compose ps`. If your containers aren't up, research the code or status and figure out why.
 
-Then open a web browser and navigate over to 'yourip:port' and complete set up.
+Then open a web browser and navigate over to 'http://yourip:port' and complete set up.
+
+![image](https://user-images.githubusercontent.com/97912341/231803063-8c2491a5-14fd-4225-8fdb-5c54c9e0fe50.png)
 
 
