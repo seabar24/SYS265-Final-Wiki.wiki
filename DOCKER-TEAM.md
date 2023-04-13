@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/97912341/231797102-e638904e-7f59-42c4-82f7-78d34d3a5615.png)
 
-To install docker:
+Install docker:
 
 - `sudo apt update`
 - `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
@@ -11,7 +11,7 @@ To install docker:
 - `sudo systemctl status docker`
 
 
-install docker-compose:
+Install docker-compose:
 
 - `sudo curl -L "[https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname](https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 - `sudo chmod +x /usr/local/bin/docker-compose`
