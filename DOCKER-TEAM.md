@@ -10,3 +10,9 @@ To install docker:
 - `sudo apt install docker-ce`
 - `sudo systemctl status docker`
 
+
+install docker-compose:
+
+- `sudo curl -L "[https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname](https://github.com/docker/compose/releases/download/1.29.2/docker-compose-%24(uname) -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+- `sudo chmod +x /usr/local/bin/docker-compose`
+- `docker-compose --version`
