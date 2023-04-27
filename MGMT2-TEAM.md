@@ -28,7 +28,7 @@
 
 ![image](https://user-images.githubusercontent.com/71162295/234952876-e17b943a-0830-47d5-b95b-8a3002bbbd36.png)
 
-- Test it out by using the command `ssh <user>@<hostname>` and you should be able to ssh without needing the passphrase.
+- Test it out by using the command `ssh <user>@<hostname>` and you should be able to ssh without needing the password or passphrase.
 
 ### Ansible Setup
 - Make a directory called `ansible/roles`. Add the hostnames of the nodes into a file called `inventory.txt` and put each ones into groups for what OS they are running.
