@@ -6,11 +6,9 @@ using sconfig, configure network settings:
 - Subnet Mask: 255.255.255.0
 - Gateway: 172.16.1.2
 - Preferred DNS: 172.16.1.2
-- Computer Name: dc1-team
+- Computer Name: dfs1-team
 - REBOOT
 
 ***
 
-Installing AD on server core using powershell:
-- `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
-- `Install-ADDSForest -DomainName team.local`
+### DFS share setup on [[MGMT1-TEAM]]
