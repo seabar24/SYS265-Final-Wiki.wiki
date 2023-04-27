@@ -1,0 +1,16 @@
+# DFS Server 1 Setup:
+- Snapshot
+
+using sconfig, configure network settings:
+- IP: 172.16.1.98
+- Subnet Mask: 255.255.255.0
+- Gateway: 172.16.1.2
+- Preferred DNS: 172.16.1.2
+- Computer Name: dc1-team
+- REBOOT
+
+***
+
+Installing AD on server core using powershell:
+- `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+- `Install-ADDSForest -DomainName team.local`
