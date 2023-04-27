@@ -10,7 +10,7 @@
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | TBD |
 | 8 | Create a Domain Group Policy that allows [[W1-TEAM]] + [[W2-TEAM]] to remote desktop between one another. | TBD |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to [[W1-TEAM]] + [[W2-TEAM]] + [[MGMT1-TEAM]]. | TBD |
-| 10 | Create a Domain group policy that moves [[W1-TEAM]] and [[W2-TEAM]] user profiles and home directories to a DFS share. | TBD |
+| 10 | Create a Domain group policy that moves [[W1-TEAM]] and [[W2-TEAM]] user profiles and home directories to a DFS share. | 5 |
 | 11 | Use Ansible to install an apt-package. | TBD |
 | 12 | Use Ansible to install a yum package. | TBD |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | TBD |
