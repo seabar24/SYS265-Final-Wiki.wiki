@@ -29,3 +29,8 @@ DNS
 - Join dc2 to team.local
 - Promote dc2 to a domain controller and select "Add a domain controller to an existing domain" and put team.local. DNS server and Global Catalog should be selected and enter the Directory Services Restore Mode password.
 - Verify the completion by opening "Active Directory Users and Computers" on dc2 and you should see the same things as dc1 
+
+***
+
+## DFS Share Setup:
+- ...
