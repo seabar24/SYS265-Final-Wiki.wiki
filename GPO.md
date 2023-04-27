@@ -1,10 +1,8 @@
-- Open group policy and right click on the domain and click create GPO in this domain/link it here
-- Go to Computer configuration > windows settings > security settings > windows firewall with advanced security > windows firewall with advanced security, to inbound rules, and create a new rule
-- Select Port in the New Inbound Rule and choose TCP and specific local port: 3389 
-- Allow the connection
-- Name The Rule
-    > After this do:
-        > Go to computer configuration, then policies, then administrative templates, then windows components, then remote desktop services, then remote desktop session host, and then connections
-        > Select All users to connect remotely by using Remote Desktop Services to Enable
-        > Go to computer configuration --> Policies --> Administrative Templates --> windows components --> Remote Desktop Services --> Remote Desktop Session Host --> Security and set require user authentication for remote connections by using network-level authentication to enable
-> Close out of the GPO and run a gpupdate /force
+Create a GPO to enable remote desktop
+- Open Group Policy Management
+- Right-click on your domain and select "Create a GPO in this domain and link it here"
+- Name the GPO something relevant ("Enable Remote Desktop")
+
+- On the new GPO, navigate to Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections.
+- Right-click the policy setting “Allow users to connect remotely by using Remote Desktop Services” and select Edit. Now enable this policy setting by selecting Enabled. Click Apply and OK.
+
