@@ -9,6 +9,9 @@
 in cmd, `gpupdate /force` to update the policy
 
 
+***
+
+
 ### Corporate wallpaper to W1, W2, & MGMT1
 Note: In order to succeed with the policy, you need mapped network drives
 - Having a share created, go on the boxes you need to map drives on, open file explorer and right-click "This PC"
