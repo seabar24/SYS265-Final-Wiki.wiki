@@ -13,7 +13,7 @@ in cmd, `gpupdate /force` to update the policy
 
 
 ### Corporate wallpaper to W1, W2, & MGMT1
-Note: In order to succeed with the policy, you need mapped network drives
+Note: In order to succeed with the policy, you need mapped network drives. The first two setups under this will help with the mapping.
 - Having a share created, go on the boxes you need to map drives on, open file explorer and right-click "This PC"
 - Select "Map network drive" and type the share name (\\mgmt1-team\dfsshare)
 
