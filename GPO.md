@@ -1,4 +1,4 @@
-### Create a GPO to enable remote desktop
+### Allowing RDP between W1 & W2
 - Open Group Policy Management
 - Right-click on your domain and select "Create a GPO in this domain and link it here"
 - Name the GPO something relevant ("Enable Remote Desktop")
@@ -8,4 +8,4 @@
 
 in cmd, `gpupdate /force` to update the policy
 
-### Create a GPO to 
+### Corporate wallpaper to W1, W2, & MGMT1
