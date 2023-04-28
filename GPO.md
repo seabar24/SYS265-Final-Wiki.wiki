@@ -7,3 +7,5 @@
 - In the Group Policy Management Editor, go to Computer Configuration > Windows Settings > Security Settings > Windows Defender Firewall with Advanced Security. Right-click the Inbound Rules section and select New Rule. Allow Port 3389/TCP through Windows Firewall.
 
 in cmd, `gpupdate /force` to update the policy
+
+### Create a GPO to 
