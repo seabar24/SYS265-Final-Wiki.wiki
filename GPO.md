@@ -9,3 +9,15 @@
 in cmd, `gpupdate /force` to update the policy
 
 ### Corporate wallpaper to W1, W2, & MGMT1
+Note: In order to succeed with the policy, you need mapped network drives
+- Having a share created, go on the boxes you need to map drives on, open file explorer and right-click "This PC"
+- Select "Map network drive" and type the share name (\\mgmt1-team\dfsshare)
+
+- Open Group Policy Management
+- Right-click on your domain and select "Create a GPO in this domain and link it here"
+- Name the GPO something relevant ("Background")
+- In the Group policy management editor, navigate to User Configuration > Desktop > Desktop > Desktop Wallpaper
+- Enable the policy and type the shared drive file path where the image is. (\\mgmt1-team\dfsshare) and hit apply.
+- Select the computers you want the wallpaper applied to, in this case W1, W2, & MGMT1. 
+
+in cmd, `gpupdate /force` to update the policy
