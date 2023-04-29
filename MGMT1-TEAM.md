@@ -43,6 +43,6 @@ DNS
 
 ![image](https://user-images.githubusercontent.com/71162295/235323153-ce6d5026-fba8-4045-85d1-4a7e23057d0b.png)
 
-- Now, go within the DFS Management and add the `SYS265` Folder to the namespace for dfs1 and dfs2
+- Select to make the `SYS265` folder with replicating and add the dfs1 and dfs2 servers to it.
 
 ![image](https://user-images.githubusercontent.com/71162295/235323428-4c6278d0-8112-4bba-88f8-fcee4ceef462.png)
