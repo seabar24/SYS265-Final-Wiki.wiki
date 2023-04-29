@@ -33,4 +33,8 @@ DNS
 ***
 
 ## DFS Share Setup:
-- ...
+- Go within Server Manager and add the DFS Management onto MGMT1
+- Go within `File Storage and Shares` >> `Shares` and create a new share named `dfsshare` for MGMT1-TEAM
+- Within the `dfsshare` make a file called `SYS265` and add the Users Profiles and Home Directories within the respective folders
+
+![image](https://user-images.githubusercontent.com/71162295/235323153-ce6d5026-fba8-4045-85d1-4a7e23057d0b.png)
