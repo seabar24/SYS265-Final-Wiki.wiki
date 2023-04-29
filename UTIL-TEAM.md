@@ -24,3 +24,10 @@
       - util-team
       - \*Press Enter On* **\<OK>**
     - \*Press Enter On* **Quit**
+
+### Adding Util-Team to team.local domain
+- `yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python`
+
+- `realm join --user=team-adm team.local`
+
+- `realm list` to verify you have joined domain.
